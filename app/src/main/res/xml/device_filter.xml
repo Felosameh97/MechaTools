@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Espressif ESP32-S2/S3/C3 Native USB CDC -->
+    <usb-device vendor-id="12346" />
+    <!-- Silicon Labs CP210x (ESP32 DevKit) -->
+    <usb-device vendor-id="4292" />
+    <!-- WCH CH340 / CH341 (Arduino clones / ESP32) -->
+    <usb-device vendor-id="6790" />
+    <!-- FTDI FT232R -->
+    <usb-device vendor-id="1027" />
+    <!-- Arduino SA -->
+    <usb-device vendor-id="9025" />
+    <!-- STMicroelectronics Virtual COM Port -->
+    <usb-device vendor-id="1155" />
+</resources>
