@@ -149,6 +149,7 @@ fun MechaNavGraph() {
                     // Sensors
                     composable("sensors_hub") {
                         SensorsHubScreen(
+                            onOpenGlobalAr = { navController.navigate("sensor_global_ar") },
                             onOpenVibration = { navController.navigate("sensor_vibration") },
                             onOpenInclinometer = { navController.navigate("sensor_inclinometer") },
                             onOpenLight = { navController.navigate("sensor_light") },
@@ -158,6 +159,7 @@ fun MechaNavGraph() {
                             onOpenExtraSensors = { navController.navigate("sensor_extra") }
                         )
                     }
+                    composable("sensor_global_ar") { GlobalArScannerScreen { navController.popBackStack() } }
                     composable("sensor_vibration") { VibrationFftScreen { navController.popBackStack() } }
                     composable("sensor_inclinometer") { InclinometerScreen { navController.popBackStack() } }
                     composable("sensor_light") { LightMeterScreen { navController.popBackStack() } }

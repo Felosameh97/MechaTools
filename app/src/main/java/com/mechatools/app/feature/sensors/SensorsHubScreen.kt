@@ -14,6 +14,7 @@ import com.mechatools.app.ui.theme.*
 
 @Composable
 fun SensorsHubScreen(
+    onOpenGlobalAr: () -> Unit,
     onOpenVibration: () -> Unit,
     onOpenInclinometer: () -> Unit,
     onOpenLight: () -> Unit,
@@ -39,6 +40,16 @@ fun SensorsHubScreen(
             verticalArrangement = Arrangement.spacedBy(10.dp),
             contentPadding = PaddingValues(vertical = 12.dp)
         ) {
+            item {
+                ToolMenuCard(
+                    title = "Global AR Workbench & Counter",
+                    subtitle = "Live AR labels, Search & Beep target lock (Resistors/Caps/ICs/LEDs) + Parts Counter",
+                    icon = Icons.Default.CenterFocusStrong,
+                    accent = MechaEmerald,
+                    badge = "AR",
+                    onClick = onOpenGlobalAr
+                )
+            }
             item {
                 ToolMenuCard(
                     title = "Vibration & FFT RPM Analyzer",
